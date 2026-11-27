@@ -41,6 +41,16 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 - The sample patients are made up.
 - This demo is for trying it out. Please use made-up patients, not real ones.
 
+## What's coming next
+
+Plans can change, and your feedback helps decide what comes first.
+
+1. **Fills in other forms for you.** Forms from funding programs, insurers and others fill in from the patient's file. If something comes out wrong, you can fix it right on the form before you print or send it.
+2. **Admin and staff roles.** An admin picks which tabs each person sees. For example, the front desk could see the schedule and patients, but not accounting.
+3. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available.
+
+No hearing aid maker has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+
 ## Feedback
 
 Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). The forms need a free GitHub account. Please don't put real patient details in them.
