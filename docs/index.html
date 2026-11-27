@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hearing Aid Database (free demo)</title>
-<meta name="description" content="A simple program for hearing clinics: schedule, patient files, hearing tests, quotes, payment plans and paperwork in one place. Free demo for Windows and the browser.">
+<meta name="description" content="Free demo of hearing clinic software that reads hearing aid makers' invoices, statements and price lists for you, plus a plain-language hearing consult.">
 <link rel="icon" type="image/png" href="img/icon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
@@ -42,8 +42,25 @@
   .box b:first-child { display: block; margin-bottom: 4px; }
   ul.plain { padding-left: 26px; margin: 0 0 14px; }
   ul.plain li { margin-bottom: 8px; }
+  .lead { font-size: 21px; margin: 0 0 20px; max-width: 820px; }
+  h3 { font-size: 23px; color: var(--brand); margin: 30px 0 12px; }
+  table.compare { width: 100%; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; font-size: 17px; }
+  table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  table.compare thead th { background: var(--soft); color: var(--brand); }
+  table.compare tbody tr:last-child td { border-bottom: 0; }
+  table.compare td:first-child { font-weight: 700; }
+  table.compare td:last-child { color: var(--brand); font-weight: 600; }
   footer { margin-top: 44px; padding: 22px 0 40px; border-top: 2px solid var(--line); color: var(--muted); font-size: 16px; }
-  @media (max-width: 700px) { body { font-size: 18px; } h1 { font-size: 30px; } .tag { font-size: 20px; } .pics { grid-template-columns: 1fr; } .btn { width: 100%; justify-content: center; } }
+  @media (max-width: 700px) { body { font-size: 18px; } h1 { font-size: 30px; } .tag { font-size: 20px; } .lead { font-size: 19px; } .pics { grid-template-columns: 1fr; } .btn { width: 100%; justify-content: center; } }
+  @media (max-width: 700px) {
+    table.compare thead { display: none; }
+    table.compare, table.compare tbody, table.compare tr, table.compare td { display: block; width: 100%; }
+    table.compare tr { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    table.compare tbody tr:last-child { border-bottom: 0; }
+    table.compare td { border: 0; padding: 2px 0; }
+    table.compare td:first-child { font-size: 18px; margin-bottom: 4px; }
+    table.compare td[data-label]::before { content: attr(data-label) ": "; font-weight: 700; color: var(--muted); }
+  }
 </style>
 </head>
 <body>
@@ -67,6 +84,32 @@
 </header>
 
 <main class="wrap">
+  <section id="different">
+    <h2>What makes it different</h2>
+    <p class="lead">Most clinic software helps you book visits and keep patient files. This one also reads the paperwork from the hearing aid makers for you, and helps patients understand their hearing and their choices.</p>
+    <div class="cards">
+      <div class="card"><b>Reads the makers' invoices</b><p>Drop in an invoice, credit or repair PDF. It finds the patient, hearing aids, serial numbers and warranty dates, and lines up each credit with the invoice it reverses.</p></div>
+      <div class="card"><b>Checks every statement</b><p>Each monthly statement is compared with last month's, so you see what's new, carried over or cleared. A line that shows up twice is flagged, and rebates link back to their invoices.</p></div>
+      <div class="card"><b>Reads new price lists</b><p>Open a maker's new price list PDF. It finds each model's new price and shows you what changed. Nothing changes until you press Apply.</p></div>
+      <div class="card"><b>Finds the best match</b><p>In the hearing consult, a few questions about the patient's day rank the newest hearing aids from 7 makers, with a percentage match, a suggested tech level and add-ons.</p></div>
+      <div class="card"><b>Shows your real costs</b><p>Prices come straight from your own price list, after ADP, with a payment plan example. The patient goes home with a summary of their results and choices.</p></div>
+      <div class="card"><b>Spots demo hearing aids</b><p>When you bring in records from Noah, a serial number used by 3 or more people is marked as a clinic demo, not saved as anyone's own hearing aid.</p></div>
+    </div>
+
+    <h3>A quick comparison</h3>
+    <table class="compare">
+      <thead><tr><th>Job</th><th>The usual way</th><th>With this program</th></tr></thead>
+      <tbody>
+        <tr><td>Makers' invoices</td><td data-label="The usual way">Typed in, or filed on paper</td><td data-label="With this program">Read from the PDF for you</td></tr>
+        <tr><td>Monthly statements</td><td data-label="The usual way">Checked by hand, line by line</td><td data-label="With this program">Compared with last month for you</td></tr>
+        <tr><td>New price lists</td><td data-label="The usual way">Prices retyped one at a time</td><td data-label="With this program">Read from the PDF, then you approve</td></tr>
+        <tr><td>Choosing hearing aids</td><td data-label="The usual way">Paper forms or one maker's guide</td><td data-label="With this program">Questions that rank 7 makers</td></tr>
+        <tr><td>Costs during the consult</td><td data-label="The usual way">Looked up on a separate sheet</td><td data-label="With this program">Your own prices, after ADP, on screen</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px">We don't know of any other program, free or paid, that reads the hearing aid makers' invoices for you. Know of one? <a href="https://github.com/PandaBeary/hearing-aid-db/issues/new/choose">Tell me</a>.</p>
+  </section>
+
   <section>
     <h2>What it does</h2>
     <div class="cards">
