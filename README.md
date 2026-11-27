@@ -55,7 +55,7 @@ No hearing aid maker has approved or partnered with the program yet. Something e
 
 Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). The forms need a free GitHub account. Please don't put real patient details in them.
 
-## Terms in plain words
+## Terms and Misc Info
 
 - **Free to try, all rights kept.** Please don't copy, change, share or sell it, or put it on another website. Share a link to this page instead. The browser version only runs from this project's official page.
 - **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
