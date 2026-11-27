@@ -15,6 +15,27 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 
 ![The week calendar with this week's visits](docs/img/schedule.webp)
 
+## What makes it different
+
+Most clinic software helps you book visits and keep patient files. This one also reads the paperwork from the hearing aid makers for you, and helps patients understand their hearing and their choices.
+
+- **Reads the makers' invoices:** drop in an invoice, credit or repair PDF. It finds the patient, hearing aids, serial numbers and warranty dates.
+- **Checks every statement:** each monthly statement is compared with last month's. A line that shows up twice is flagged.
+- **Reads new price lists:** it finds each model's new price and shows what changed. Nothing changes until you press Apply.
+- **Finds the best match:** in the hearing consult, a few questions about the patient's day rank the newest hearing aids from 7 makers.
+- **Shows your real costs:** prices come from your own price list, after ADP, with a payment plan example.
+- **Spots demo hearing aids:** in records from Noah, a serial number used by 3 or more people is marked as a clinic demo.
+
+| Job | The usual way | With this program |
+|---|---|---|
+| Makers' invoices | Typed in, or filed on paper | Read from the PDF for you |
+| Monthly statements | Checked by hand, line by line | Compared with last month for you |
+| New price lists | Prices retyped one at a time | Read from the PDF, then you approve |
+| Choosing hearing aids | Paper forms or one maker's guide | Questions that rank 7 makers |
+| Costs during the consult | Looked up on a separate sheet | Your own prices, after ADP, on screen |
+
+We don't know of any other program, free or paid, that reads the hearing aid makers' invoices for you. Know of one? [Tell me](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+
 ## What it does
 
 - **Schedule:** day, week and list views. Shows your Blueprint OMS calendar too.
@@ -46,9 +67,8 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 Plans can change, and your feedback helps decide what comes first.
 
 1. **Fills in other forms for you.** Forms from funding programs, insurers and others fill in from the patient's file. If something comes out wrong, you can fix it right on the form before you print or send it.
-2. **Invoicing and payment tracking.** Auto fill on selected products to create an invoice. Payments will be tracked with abilities to change various things.
-3. **Admin and staff roles.** An admin picks which tabs and features each person sees or allow. For example, the front desk could see the schedule and patients, but not accounting.
-4. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available.
+2. **Admin and staff roles.** An admin picks which tabs each person sees. For example, the front desk could see the schedule and patients, but not accounting.
+3. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available.
 
 No hearing aid maker has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
@@ -56,7 +76,7 @@ No hearing aid maker has approved or partnered with the program yet. Something e
 
 Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). The forms need a free GitHub account. Please don't put real patient details in them.
 
-## Terms and Misc Info
+## Terms in plain words
 
 - **Free to try, all rights kept.** Please don't copy, change, share or sell it, or put it on another website. Share a link to this page instead. The browser version only runs from this project's official page.
 - **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
