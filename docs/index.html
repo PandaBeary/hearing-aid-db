@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearing Aid Database (free demo)</title>
+<meta name="description" content="A simple program for hearing clinics: schedule, patient files, hearing tests, quotes, payment plans and paperwork in one place. Free demo for Windows and the browser.">
+<link rel="icon" type="image/png" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+  :root { --ink: #1d2433; --muted: #5a6478; --line: #dfe3ec; --soft: #f4f6fb; --brand: #27348b; --brand2: #3d4db7; --note: #fff8e6; --noteline: #f0d48a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 19px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: #fff; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 22px; }
+  a { color: var(--brand2); }
+  header.hero { background: linear-gradient(180deg, #eef1fb, #fff); padding: 44px 0 30px; }
+  .brand { display: flex; gap: 16px; align-items: center; }
+  .brand svg { width: 64px; height: 64px; flex: none; }
+  h1 { font-size: 38px; line-height: 1.2; margin: 0; color: var(--brand); }
+  .tag { font-size: 22px; margin: 18px 0 6px; max-width: 760px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 8px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; border: 2px solid var(--brand); color: var(--brand); background: #fff; }
+  .btn.primary { background: var(--brand); color: #fff; }
+  .btn:hover { filter: brightness(1.08); }
+  .small { font-size: 16px; color: var(--muted); }
+  .shot { margin: 28px 0 0; }
+  .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(20, 30, 70, .14); }
+  section { padding: 38px 0 8px; }
+  h2 { font-size: 29px; color: var(--brand); margin: 0 0 16px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--soft); }
+  .card b { display: block; font-size: 20px; margin-bottom: 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 17px; }
+  .pics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .pics figure { margin: 0; }
+  .pics img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+  .pics figcaption { font-size: 16px; color: var(--muted); margin-top: 6px; }
+  ol.steps { padding-left: 28px; margin: 0 0 14px; }
+  ol.steps li { margin-bottom: 10px; padding-left: 4px; }
+  .box { border-radius: 12px; padding: 14px 18px; margin: 16px 0; background: var(--note); border: 1px solid var(--noteline); }
+  .box b:first-child { display: block; margin-bottom: 4px; }
+  ul.plain { padding-left: 26px; margin: 0 0 14px; }
+  ul.plain li { margin-bottom: 8px; }
+  footer { margin-top: 44px; padding: 22px 0 40px; border-top: 2px solid var(--line); color: var(--muted); font-size: 16px; }
+  @media (max-width: 700px) { body { font-size: 18px; } h1 { font-size: 30px; } .tag { font-size: 20px; } .pics { grid-template-columns: 1fr; } .btn { width: 100%; justify-content: center; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#27348b"/><circle cx="22" cy="32" r="4.5" fill="#fff"/><path d="M30 22a14 14 0 0 1 0 20M36 17a21 21 0 0 1 0 30M42 12a28 28 0 0 1 0 40" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></svg>
+      <h1>Hearing Aid Database</h1>
+    </div>
+    <p class="tag">A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place.</p>
+    <p class="sub">This is a free demo. Try it, then tell me what you think.</p>
+    <div class="box" style="margin:0 0 22px;font-weight:600">Please note: all prices in this demo are made up. They are NOT real prices, and don't match any clinic or hearing aid maker.</div>
+    <div class="btns">
+      <a class="btn primary" href="app.html">Try it in your browser</a>
+      <a class="btn" href="https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip">Download for Windows</a>
+      <a class="btn" href="tutorial.html">Read the tutorial</a>
+    </div>
+    <p class="small">Windows 10 or 11 (64-bit). The browser version works in Chrome or Edge, with nothing to install.</p>
+    <div class="shot"><img src="img/schedule.webp" width="1200" height="800" alt="The week calendar with this week's visits and today's list"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>What it does</h2>
+    <div class="cards">
+      <div class="card"><b>Schedule</b><p>Day, week and list views. Shows your Blueprint OMS calendar too, and copies phone numbers and addresses from the notes into patient files.</p></div>
+      <div class="card"><b>Patient files</b><p>Details, visits, hearing tests, notes, payment plans and hearing aids on one page. Search by name, phone, health card or serial number.</p></div>
+      <div class="card"><b>Hearing tests</b><p>Click the chart or type the numbers. Prints a clean copy with your clinic's details.</p></div>
+      <div class="card"><b>Hearing consult</b><p>A big-screen, step-by-step talk with the patient: their results in plain words, their options and costs, and a next step they choose.</p></div>
+      <div class="card"><b>Prices and quotes</b><p>A price list, a price guide for patients, and quotes that compare models side by side, with or without ADP funding.</p></div>
+      <div class="card"><b>Payment plans</b><p>The payment schedule fills in by itself. Late payments stand out. Only the last 4 digits of a card are kept.</p></div>
+      <div class="card"><b>Paperwork</b><p>Drop in invoices, credits, repairs, statements and rebates as PDFs. The program reads them and keeps track of warranties.</p></div>
+      <div class="card"><b>Phone view and reminders</b><p>See today's visits on your phone, and email patients a reminder before their visit. (Windows program)</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>A closer look</h2>
+    <div class="pics">
+      <figure><img src="img/patient.webp" width="1200" height="800" alt="A patient's file" loading="lazy"><figcaption>A patient's file.</figcaption></figure>
+      <figure><img src="img/consult-show.webp" width="1200" height="800" alt="The hearing consult, showing where speech sounds sit" loading="lazy"><figcaption>The hearing consult explains results in plain words.</figcaption></figure>
+      <figure><img src="img/quote.webp" width="1200" height="800" alt="A quote comparing two hearing aids" loading="lazy"><figcaption>A quote comparing two options.</figcaption></figure>
+      <figure><img src="img/phone-today.webp" width="520" height="885" alt="Today's visits on a phone" loading="lazy" style="max-width:300px;margin:0 auto"><figcaption>Today's visits on your phone.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Install it on Windows</h2>
+    <ol class="steps">
+      <li>Press <a href="https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip">Download for Windows</a>. If your browser says the file isn't commonly downloaded, choose <b>Keep</b>.</li>
+      <li>Open the zip file and double-click <b>Hearing-Aid-Database-Demo-Setup</b>.</li>
+      <li>If a blue box says <b>Windows protected your PC</b>, press <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>Press <b>Next</b> and <b>Install</b>. A shortcut appears on your desktop.</li>
+    </ol>
+    <div class="box"><b>Why does Windows warn me?</b>Windows warns about programs that aren't signed with a paid certificate. This one isn't signed yet, so Windows shows "Unknown publisher". The publisher is PandaBeary, the person who made it.</div>
+    <p>To remove it later, use <b>Settings &gt; Apps</b> like any other program. Your records file stays in your Documents folder.</p>
+  </section>
+
+  <section>
+    <h2>Your records stay with you</h2>
+    <ul class="plain">
+      <li>There's no account and no cloud. Records stay on the computer you use.</li>
+      <li>Start with the made-up sample patients to look around.</li>
+      <li>This demo is for trying it out. Please use made-up patients, not real ones.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Tell me what you think</h2>
+    <p>Something confusing, broken, or missing? Ideas big and small are welcome.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/PandaBeary/hearing-aid-db/issues/new/choose">Give feedback or suggest an idea</a>
+    </div>
+    <p class="small">The feedback forms are on GitHub, which needs a free account. In the program, the same link is under the <b>?</b> Help button.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Hearing Aid Database demo, version 1.7.1. &copy; 2026 PandaBeary. All rights reserved. Free to download and try. Please don't copy, change, share or sell it without asking. See the <a href="https://github.com/PandaBeary/hearing-aid-db/blob/main/LICENSE">license</a>.<br>
+  Not medical advice: the program helps with paperwork and explanations, and doesn't replace your professional judgement. Not made by, approved by or connected to any hearing aid maker, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners. No tracking, no ads, and no outside fonts or scripts on this page.</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+Hearing Aid Database (demo)
+Copyright (c) 2026 PandaBeary. All rights reserved.
+
+This license covers the Hearing Aid Database demo: the Windows program, the
+browser version, the tutorial, the web pages and every other file in this
+repository, except the open-source parts listed in THIRD-PARTY-NOTICES.md,
+which keep their own licenses.
+
+WHAT YOU MAY DO
+
+You may download, install and use the demo to try it out and to give feedback.
+
+WHAT YOU MAY NOT DO WITHOUT WRITTEN PERMISSION
+
+Unless PandaBeary gives you permission in writing, you may not:
+
+  1. copy, share, publish or host the program or its files anywhere else
+     (please share a link to this repository instead);
+  2. change, translate, take apart, reverse engineer or build on the program
+     or its files, except as the law allows despite this limit;
+  3. sell, rent or lend the program, or use it as part of a paid product or
+     service;
+  4. remove or change the copyright notices, the name of the author, or the
+     check that the browser version runs only from its official page;
+  5. use the program, its screens or its wording to make a program that
+     competes with it.
+
+FEEDBACK
+
+If you send feedback, ideas or suggestions, PandaBeary may use them to improve
+the program, without owing you anything for them.
+
+NOT MEDICAL ADVICE
+
+The program helps with clinic paperwork and with explaining results to
+patients. It is not a medical device, and it does not replace the training and
+judgement of a hearing care professional. Check every result it shows, such as
+hearing test summaries, quotes and payment plans, before you rely on it.
+
+PATIENT INFORMATION
+
+The demo is for trying the program with made-up patients. If you put real
+patient information into it anyway, you are responsible for keeping that
+information private and secure, and for following the privacy laws that apply
+to you, such as PHIPA in Ontario. The program keeps its records on your own
+computer and does not send them to PandaBeary.
+
+NOT CONNECTED TO ANY COMPANY
+
+The program is not made by, approved by or connected to any hearing aid
+maker, Blueprint Solutions (Blueprint OMS) or HIMSA (Noah). Brand and product
+names belong to their owners and are used only to say what the program works
+with. All prices in the demo are made up and are not real prices.
+
+NO WARRANTY
+
+The program is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. The demo is for trying
+the program out. It is not meant for storing real patient records.
+
+LIMIT OF LIABILITY
+
+In no event shall PandaBeary be liable for any claim, damages or other
+liability, whether in an action of contract, tort or otherwise, arising from,
+out of or in connection with the program or the use of or other dealings in
+the program.
+
+ENDING THIS PERMISSION
+
+If you break these terms, your permission to use the program ends, and you
+must delete your copies.
+
+To ask for permission, open an issue at
+https://github.com/PandaBeary/hearing-aid-db/issues

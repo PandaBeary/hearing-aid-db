@@ -1,0 +1,58 @@
+# Hearing Aid Database (free demo)
+
+A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place.
+
+This is a free demo. Try it, then [tell me what you think](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+
+> **Please note: all prices in this demo are made up. They are NOT real prices**, and don't match any clinic or hearing aid maker.
+
+| | |
+|---|---|
+| **Try it in your browser** | [Open the demo](https://pandabeary.github.io/hearing-aid-db/app.html) (Chrome or Edge, nothing to install) |
+| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit) |
+| **Tutorial** | [How to use it, step by step](https://pandabeary.github.io/hearing-aid-db/tutorial.html) |
+| **Project page** | [pandabeary.github.io/hearing-aid-db](https://pandabeary.github.io/hearing-aid-db/) |
+
+![The week calendar with this week's visits](docs/img/schedule.webp)
+
+## What it does
+
+- **Schedule:** day, week and list views. Shows your Blueprint OMS calendar too.
+- **Patient files:** details, visits, hearing tests, notes, payment plans and hearing aids on one page.
+- **Hearing tests:** click the chart or type the numbers, then print a clean copy.
+- **Hearing consult:** a big-screen, step-by-step talk that explains the results in plain words.
+- **Prices and quotes:** a price list, a price guide for patients, and side-by-side quotes.
+- **Payment plans:** the schedule fills in by itself, and late payments stand out.
+- **Paperwork:** drop in invoices, credits, repairs, statements and rebates as PDFs.
+- **Phone view and email reminders:** in the Windows program.
+
+## Install it on Windows
+
+1. Download [Hearing-Aid-Database-Demo-Setup.zip](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip). If your browser says the file isn't commonly downloaded, choose **Keep**.
+2. Open the zip file and double-click **Hearing-Aid-Database-Demo-Setup**.
+3. If a blue box says **Windows protected your PC**, press **More info**, then **Run anyway**.
+4. Press **Next** and **Install**. A shortcut appears on your desktop.
+
+**Why does Windows warn me?** Windows warns about programs that aren't signed with a paid certificate. This one isn't signed yet, so Windows shows "Unknown publisher". The publisher is PandaBeary.
+
+## Your records stay with you
+
+- There's no account and no cloud. Records stay on the computer you use.
+- The sample patients are made up.
+- This demo is for trying it out. Please use made-up patients, not real ones.
+
+## Feedback
+
+Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). The forms need a free GitHub account. Please don't put real patient details in them.
+
+## Terms in plain words
+
+- **Free to try, all rights kept.** Please don't copy, change, share or sell it, or put it on another website. Share a link to this page instead. The browser version only runs from this project's official page.
+- **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
+- **Not medical advice.** It helps with paperwork and explanations. It doesn't replace your training or judgement. Check every result before you use it.
+- **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid maker, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners and only say what the program works with.
+- **Privacy.** No account, no tracking, no ads. Your records stay on your computer.
+
+## License
+
+Copyright 2026 PandaBeary. All rights reserved. You're welcome to download the demo, use it to try it out, and give feedback. Please don't copy, change, share or sell it without asking. See [LICENSE](LICENSE) for the full terms, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the open-source parts it uses.
