@@ -1,4 +1,4 @@
-# Hearing Aid Database (free demo)
+# Hearing Aid Database (working prototype)
 
 A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place. With more upcoming features to allow faster and efficient work flow!
 
