@@ -1,6 +1,6 @@
 # Hearing Aid Database (free demo)
 
-A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place.
+A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place. With more upcoming features to allow faster and efficient work flow!
 
 This is a free demo. Try it, then [tell me what you think](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
@@ -17,7 +17,7 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 
 ## What makes it different
 
-Most clinic software helps you book visits and keep patient files. This one also reads the paperwork from the hearing aid makers for you, and helps patients understand their hearing and their choices.
+Most clinic software helps you book visits and keep patient files. This one also reads the paperwork from most of the manufacturers, and helps patients understand their hearing and their choices.
 
 - **Reads the makers' invoices:** drop in an invoice, credit or repair PDF. It finds the patient, hearing aids, serial numbers and warranty dates.
 - **Checks every statement:** each monthly statement is compared with last month's. A line that shows up twice is flagged.
@@ -26,9 +26,9 @@ Most clinic software helps you book visits and keep patient files. This one also
 - **Shows your real costs:** prices come from your own price list, after ADP, with a payment plan example.
 - **Spots demo hearing aids:** in records from Noah, a serial number used by 3 or more people is marked as a clinic demo.
 
-| Job | The usual way | With this program |
+| Task | The usual way | With this program |
 |---|---|---|
-| Makers' invoices | Typed in, or filed on paper | Read from the PDF for you |
+| Invoices | Typed in, or filed on paper | Read from the PDF for you |
 | Monthly statements | Checked by hand, line by line | Compared with last month for you |
 | New price lists | Prices retyped one at a time | Read from the PDF, then you approve |
 | Choosing hearing aids | Paper forms or one maker's guide | Questions that rank 7 makers |
@@ -68,10 +68,11 @@ Plans can change, and your feedback helps decide what comes first.
 
 1. **Fills in other forms for you.** Forms from funding programs, insurers and others fill in from the patient's file. If something comes out wrong, you can fix it right on the form before you print or send it.
 2. **Admin and staff roles.** An admin picks which tabs each person sees. For example, the front desk could see the schedule and patients, but not accounting.
-3. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available.
+3. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available. It will auto-detect the appropriate manufacturer forms if needed.
 4. **Invoice and payment tracking.** Make invoices and receipts for patients, and keep track of their payments. See at a glance what's been paid and what's still owing.
+5. **Third-Party.** Tutorial/assistance of how different third-party works with steps, prices, and interval of dates for allowed payments; with forms and auto-fill available.
 
-No hearing aid maker has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+No hearing aid manufacturers has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
 ## Feedback
 
