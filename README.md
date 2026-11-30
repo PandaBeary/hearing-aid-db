@@ -1,10 +1,10 @@
 # Hearing Aid Database (working prototype)
 
-A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid makers, all in one place. With more upcoming features to allow faster and efficient work flow!
+A simple program for hearing clinics. Your schedule, patient files, hearing tests, quotes, payment plans and the paperwork from the hearing aid manufacturers, all in one place. With more upcoming features to allow faster and efficient work flow!
 
 This is a free demo. Try it, then [tell me what you think](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
-> **Please note: all prices in this demo are made up. They are NOT real prices**, and don't match any clinic or hearing aid maker.
+> **Please note: all prices in this demo are made up. They are NOT real prices**, and don't match any clinic or hearing aid manufacturer.
 
 | | |
 |---|---|
@@ -19,10 +19,10 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 
 Most clinic software helps you book visits and keep patient files. This one also reads the paperwork from most of the manufacturers, and helps patients understand their hearing and their choices.
 
-- **Reads the makers' invoices:** drop in an invoice, credit or repair PDF. It finds the patient, hearing aids, serial numbers and warranty dates.
+- **Reads the manufacturers' invoices:** drop in an invoice, credit or repair PDF. It finds the patient, hearing aids, serial numbers and warranty dates.
 - **Checks every statement:** each monthly statement is compared with last month's. A line that shows up twice is flagged.
 - **Reads new price lists:** it finds each model's new price and shows what changed. Nothing changes until you press Apply.
-- **Finds the best match:** in the hearing consult, a few questions about the patient's day rank the newest hearing aids from 7 makers.
+- **Finds the best match:** in the hearing consult, a few questions about the patient's day rank the newest hearing aids from 7 manufacturers.
 - **Shows your real costs:** prices come from your own price list, after ADP, with a payment plan example.
 - **Spots demo hearing aids:** in records from Noah, a serial number used by 3 or more people is marked as a clinic demo.
 
@@ -31,10 +31,10 @@ Most clinic software helps you book visits and keep patient files. This one also
 | Invoices | Typed in, or filed on paper | Read from the PDF for you |
 | Monthly statements | Checked by hand, line by line | Compared with last month for you |
 | New price lists | Prices retyped one at a time | Read from the PDF, then you approve |
-| Choosing hearing aids | Paper forms or one maker's guide | Questions that rank 7 makers |
+| Choosing hearing aids | Paper forms or one manufacturer's guide | Questions that rank 7 manufacturers |
 | Costs during the consult | Looked up on a separate sheet | Your own prices, after ADP, on screen |
 
-We don't know of any other program, free or paid, that reads the hearing aid makers' invoices for you. Know of one? [Tell me](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+We don't know of any other program, free or paid, that reads the hearing aid manufacturers' invoices for you. Know of one? [Tell me](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
 ## What it does
 
@@ -68,11 +68,11 @@ Plans can change, and your feedback helps decide what comes first.
 
 1. **Fills in other forms for you.** Forms from funding programs, insurers and others fill in from the patient's file. If something comes out wrong, you can fix it right on the form before you print or send it.
 2. **Admin and staff roles.** An admin picks which tabs each person sees. For example, the front desk could see the schedule and patients, but not accounting.
-3. **Order hearing aids from the program.** First, orders go to the hearing aid maker by email, written up for you. Later, ordering straight from the program, but only if a maker approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the maker makes them available. It will auto-detect the appropriate manufacturer forms if needed.
+3. **Order hearing aids from the program.** First, orders go to the hearing aid manufacturer by email, written up for you. Later, ordering straight from the program, but only if a manufacturer approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the manufacturer makes them available. It will auto-detect the appropriate manufacturer forms if needed.
 4. **Invoice and payment tracking.** Make invoices and receipts for patients, and keep track of their payments. See at a glance what's been paid and what's still owing.
 5. **Third-Party.** Tutorial/assistance of how different third-party works with steps, prices, and interval of dates for allowed payments; with forms and auto-fill available.
 
-No hearing aid manufacturers has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
+No hearing aid manufacturer has approved or partnered with the program yet. Something else you'd like to see? [Suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose).
 
 ## Feedback
 
@@ -83,7 +83,7 @@ Something confusing, broken, or missing? [Give feedback or suggest an idea](http
 - **Free to try, all rights kept.** Please don't copy, change, share or sell it, or put it on another website. Share a link to this page instead. The browser version only runs from this project's official page.
 - **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
 - **Not medical advice.** It helps with paperwork and explanations. It doesn't replace your training or judgement. Check every result before you use it.
-- **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid maker, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners and only say what the program works with.
+- **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners and only say what the program works with.
 - **Privacy.** No account, no tracking, no ads. Your records stay on your computer.
 
 ## License
