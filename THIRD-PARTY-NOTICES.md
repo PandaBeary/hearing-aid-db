@@ -7,6 +7,7 @@ The Hearing Aid Database demo uses these open-source parts. Each keeps its own l
 | [Electron](https://www.electronjs.org/) 37 | Runs the Windows program | MIT |
 | [Chromium](https://www.chromium.org/) (inside Electron) | Shows the program's pages | BSD-style and others, listed in `LICENSES.chromium.html` in the program folder |
 | [PDF.js](https://mozilla.github.io/pdf.js/) 3.11 | Reads PDF invoices, statements and price lists | Apache License 2.0 |
+| [pdf-lib](https://pdf-lib.js.org/) 1.17 by Andrew Dillon, with pako, @pdf-lib/standard-fonts, @pdf-lib/upng and tslib inside it | Fills in manufacturer order forms and makes order sheets | MIT (pako: MIT and Zlib; tslib: 0BSD) |
 | [Tesseract.js](https://github.com/naptha/tesseract.js) 5.1 and tesseract.js-core | Reads pictures of cards and scanned paper | Apache License 2.0 |
 | @tesseract.js-data/eng | English reading data for Tesseract.js | MIT (the data itself: Apache License 2.0) |
 | [Nodemailer](https://nodemailer.com/) 7 | Sends the reminder emails | MIT No Attribution (MIT-0) |
