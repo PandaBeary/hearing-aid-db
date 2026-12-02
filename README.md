@@ -74,7 +74,6 @@ What each version added, newest first.
 
 ### 1.9.6 (December 2026)
 
-- **Visit counter:** the website counts visits with GoatCounter, so I can see if people are using the demo. No cookies, and nothing that identifies you.
 - Better protection against copies of the demo on other websites.
 
 ### 1.9.5 (December 2026)
