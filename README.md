@@ -72,10 +72,6 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 
 What each version added, newest first.
 
-### 1.9.6 (December 2026)
-
-- Better protection against copies of the demo on other websites.
-
 ### 1.9.5 (December 2026)
 
 - **Search everything:** one box at the top finds patients, hearing aids and serial numbers, orders, invoices, notes, payment plans, price list models and pages of the program. Click a result to open it.
@@ -99,7 +95,7 @@ What each version added, newest first.
 - Phone view and email reminders in the Windows program.
 - **Added November 30:** My colour sets, and your own colours now work in dark mode too.
 
-### Before the public demo
+### Before the public demo (October and November 2026)
 
 - **Versions 1.0 to 1.7.0** came before the public demo. It started by reading the manufacturers' invoices, credits and exchanges, then grew to cover statements and rebates, patient files, the schedule, hearing tests and the hearing consult.
 - **Version 1.5** added the phone view, email reminders and details from Blueprint appointments.
@@ -126,7 +122,7 @@ Something confusing, broken, or missing? [Give feedback or suggest an idea](http
 - **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
 - **Not medical advice.** It helps with paperwork and explanations. It doesn't replace your training or judgement. Check every result before you use it.
 - **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners and only say what the program works with.
-- **Privacy.** No account, no ads. Your records stay on your computer. The website counts visits with GoatCounter, without cookies or anything that identifies you.
+- **Privacy.** No account, no tracking, no ads. Your records stay on your computer.
 
 ## License
 
