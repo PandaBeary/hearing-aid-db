@@ -95,7 +95,7 @@ What each version added, newest first.
 - Phone view and email reminders in the Windows program.
 - **Added November 30:** My colour sets, and your own colours now work in dark mode too.
 
-### Before the public demo (October and November 2026)
+### Before the public demo
 
 - **Versions 1.0 to 1.7.0** came before the public demo. It started by reading the manufacturers' invoices, credits and exchanges, then grew to cover statements and rebates, patient files, the schedule, hearing tests and the hearing consult.
 - **Version 1.5** added the phone view, email reminders and details from Blueprint appointments.
