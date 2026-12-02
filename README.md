@@ -9,7 +9,7 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 | | |
 |---|---|
 | **Try it in your browser** | [Open the demo](https://pandabeary.github.io/hearing-aid-db/app.html) (Chrome or Edge, nothing to install) |
-| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit). It's still version 1.7.1, so the newest features, like Orders, are only in the browser version for now. |
+| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit). It's version 1.9.3, the same as the browser version. |
 | **Tutorial** | [How to use it, step by step](https://pandabeary.github.io/hearing-aid-db/tutorial.html) |
 | **Project page** | [pandabeary.github.io/hearing-aid-db](https://pandabeary.github.io/hearing-aid-db/) |
 
@@ -54,6 +54,8 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 2. Open the zip file and double-click **Hearing-Aid-Database-Demo-Setup**.
 3. If a blue box says **Windows protected your PC**, press **More info**, then **Run anyway**.
 4. Press **Next** and **Install**. A shortcut appears on your desktop.
+
+**Have an older version?** Install the new one the same way. Your records stay safe.
 
 **Why does Windows warn me?** Windows warns about programs that aren't signed with a paid certificate. This one isn't signed yet, so Windows shows "Unknown publisher". The publisher is PandaBeary.
 
