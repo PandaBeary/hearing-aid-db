@@ -9,7 +9,7 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 | | |
 |---|---|
 | **Try it in your browser** | [Open the demo](https://pandabeary.github.io/hearing-aid-db/app.html) (Chrome or Edge, nothing to install) |
-| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit). It's version 1.9.3, the same as the browser version, and it updates itself. |
+| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit). It updates itself, so it always matches the browser version. |
 | **Tutorial** | [How to use it, step by step](https://pandabeary.github.io/hearing-aid-db/tutorial.html) |
 | **Project page** | [pandabeary.github.io/hearing-aid-db](https://pandabeary.github.io/hearing-aid-db/) |
 
@@ -45,6 +45,7 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 - **Prices and quotes:** a price list with each hearing aid's specs, a price guide for patients, and side-by-side quotes.
 - **Orders:** step-by-step orders for every manufacturer. The patient's details fill in, and the program writes the order sheet and the email for you.
 - **Payment plans:** the schedule fills in by itself, and late payments stand out.
+- **Search:** one box finds patients, hearing aids, orders, invoices and more. **Ctrl+F** finds words on the screen you're on.
 - **Paperwork:** drop in invoices, credits, repairs, statements and rebates as PDFs.
 - **Phone view and email reminders:** in the Windows program.
 
@@ -66,6 +67,38 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 - There's no account and no cloud. Records stay on the computer you use.
 - The sample patients are made up.
 - This demo is for trying it out. Please use made-up patients, not real ones.
+
+## Update history
+
+What each version added, newest first.
+
+### 1.9.5 (December 2026)
+
+- **Search everything:** one box at the top finds patients, hearing aids and serial numbers, orders, invoices, notes, payment plans, price list models and pages of the program. Click a result to open it.
+- **Find on this screen:** press **Ctrl+F**, type a word, and every match on the screen lights up. Press **Enter** for the next one.
+- The Windows program gets this update by itself.
+
+### 1.9.3 (December 2026)
+
+- **Orders:** step-by-step orders for every manufacturer: hearing aids, custom earpieces, repairs, returns, lost or damaged claims and parts. The patient's details fill in, and the program writes the order sheet and the email.
+- **Hearing aid specs:** each model in the price list shows its specs and release date, with a New tag for its first year.
+- **Ready-made price updates:** a manufacturer's new models and prices, ready to check before you apply them.
+- **Windows program:** the same version as the browser one, and from now on it updates itself.
+
+### 1.7.1 (November 2026): the first public demo
+
+- Schedule with day, week and list views, and your Blueprint OMS calendar.
+- Patient files, hearing tests, notes and a step-by-step hearing consult.
+- Reads invoices, credits, repairs, statements and rebates from the manufacturers' PDFs.
+- Price list, price guide for patients, quotes and payment plans.
+- Brings in patients and hearing tests from Noah.
+- Phone view and email reminders in the Windows program.
+- **Added November 30:** My colour sets, and your own colours now work in dark mode too.
+
+### Before the public demo (October and November 2026)
+
+- **Versions 1.0 to 1.7.0** came before the public demo. It started by reading the manufacturers' invoices, credits and exchanges, then grew to cover statements and rebates, patient files, the schedule, hearing tests and the hearing consult.
+- **Version 1.5** added the phone view, email reminders and details from Blueprint appointments.
 
 ## What's coming next
 
