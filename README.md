@@ -9,7 +9,7 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 | | |
 |---|---|
 | **Try it in your browser** | [Open the demo](https://pandabeary.github.io/hearing-aid-db/app.html) (Chrome or Edge, nothing to install) |
-| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit) |
+| **Windows program** | [Download for Windows](https://github.com/PandaBeary/hearing-aid-db/releases/latest/download/Hearing-Aid-Database-Demo-Setup.zip) (Windows 10 or 11, 64-bit). It's still version 1.7.1, so the newest features, like Orders, are only in the browser version for now. |
 | **Tutorial** | [How to use it, step by step](https://pandabeary.github.io/hearing-aid-db/tutorial.html) |
 | **Project page** | [pandabeary.github.io/hearing-aid-db](https://pandabeary.github.io/hearing-aid-db/) |
 
@@ -42,7 +42,8 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 - **Patient files:** details, visits, hearing tests, notes, payment plans and hearing aids on one page.
 - **Hearing tests:** click the chart or type the numbers, then print a clean copy.
 - **Hearing consult:** a big-screen, step-by-step talk that explains the results in plain words.
-- **Prices and quotes:** a price list, a price guide for patients, and side-by-side quotes.
+- **Prices and quotes:** a price list with each hearing aid's specs, a price guide for patients, and side-by-side quotes.
+- **Orders:** step-by-step orders for every manufacturer. The patient's details fill in, and the program writes the order sheet and the email for you.
 - **Payment plans:** the schedule fills in by itself, and late payments stand out.
 - **Paperwork:** drop in invoices, credits, repairs, statements and rebates as PDFs.
 - **Phone view and email reminders:** in the Windows program.
@@ -68,7 +69,7 @@ Plans can change, and your feedback helps decide what comes first.
 
 1. **Fills in other forms for you.** Forms from funding programs, insurers and others fill in from the patient's file. If something comes out wrong, you can fix it right on the form before you print or send it.
 2. **Admin and staff roles.** An admin picks which tabs each person sees. For example, the front desk could see the schedule and patients, but not accounting.
-3. **Order hearing aids from the program.** First, orders go to the hearing aid manufacturer by email, written up for you. Later, ordering straight from the program, but only if a manufacturer approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the manufacturer makes them available. It will auto-detect the appropriate manufacturer forms if needed.
+3. **Order hearing aids straight from the program.** Orders by email are already in the demo, written up for you. Next is ordering straight from the program, but only if a manufacturer approves it or partners with it. Their order papers and invoices would then be saved to the patient's file automatically, when the manufacturer makes them available. It will auto-detect the appropriate manufacturer forms if needed.
 4. **Invoice and payment tracking.** Make invoices and receipts for patients, and keep track of their payments. See at a glance what's been paid and what's still owing.
 5. **Third-Party.** Tutorial/assistance of how different third-party works with steps, prices, and interval of dates for allowed payments; with forms and auto-fill available.
 
