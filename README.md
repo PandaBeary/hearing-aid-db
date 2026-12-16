@@ -72,6 +72,16 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 
 What each version added, newest first.
 
+### 1.10.15 (December 2026)
+
+- **Appointment tools:** My screen, a checklist for each visit, an after-visit review, callbacks that are due, and What's working.
+- **Hearing aid colours:** each model's colours with their codes, in Details on the price list, on quotes and in the Hearing consult. Orders only show the colours the chosen model comes in, and each patient's hearing aid colour is kept on their page.
+- **Orders:** receiver, dome and wax guard lists for Oticon, Bernafon, ReSound, Signia and Widex, the same as Phonak. Only the choices that fit the chosen model show. Slim tube lengths use each manufacturer's own sizes.
+- **Your own product pictures:** add a picture for a hearing aid in **Update prices**. It shows in Details, on quotes, in the consult and in Orders.
+- **Easier to use:** a Back button, Ctrl + mouse wheel to zoom, your own keyboard shortcuts, Undo after every delete, and error messages in plain words.
+- The More information and guides page is gone. The tutorial is still in the Help menu and on this website.
+- The Windows program gets this update by itself.
+
 ### 1.9.5 (December 2026)
 
 - **Search everything:** one box at the top finds patients, hearing aids and serial numbers, orders, invoices, notes, payment plans, price list models and pages of the program. Click a result to open it.
