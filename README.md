@@ -72,6 +72,12 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 
 What each version added, newest first.
 
+### 1.10.16 (December 2026)
+
+- **Scrolling with bigger text:** on a patient's page, wide tables now only scroll sideways in their own box, so scrolling up and down always moves the page. When the text is made smaller again, the tables go back to normal right away.
+- The page no longer jumps back up to a box you clicked into when the screen updates by itself.
+- The Windows program gets this update by itself.
+
 ### 1.10.15 (December 2026)
 
 - **Appointment tools:** My screen, a checklist for each visit, an after-visit review, callbacks that are due, and What's working.
