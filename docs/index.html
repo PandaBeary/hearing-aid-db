@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hearing Aid Database (working prototype)</title>
-<meta name="description" content="Free demo of hearing clinic software that reads hearing aid manufacturers' invoices, statements and price lists for you, plus a plain-language hearing consult.">
+<meta name="description" content="Free demo of hearing clinic software that reads hearing aid manufacturers' invoices, statements and price lists for you, plus a hearing consult that explains results in everyday language.">
 <link rel="icon" type="image/png" href="img/icon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
@@ -81,7 +81,7 @@
       <a class="btn" href="tutorial.html">Read the tutorial</a>
     </div>
     <p class="small">Windows 10 or 11 (64-bit). The Windows program updates itself, so it always matches the browser version. The browser version works in Chrome or Edge, with nothing to install.</p>
-    <div class="shot"><img src="img/schedule.webp" width="1200" height="800" alt="The week calendar with this week's visits and today's list"></div>
+    <div class="shot"><img src="img/home.webp" width="1200" height="800" alt="The Home page, with big buttons for everyday jobs and today's appointments"></div>
   </div>
 </header>
 
@@ -115,24 +115,33 @@
   <section>
     <h2>What it does</h2>
     <div class="cards">
+      <div class="card"><b>Home</b><p>Big buttons for everyday jobs, today's appointments, and anything that's waiting for you.</p></div>
+      <div class="card"><b>Help that shows you</b><p>Type what you want to do in your own words. You get the steps, and it points at each button on the screen.</p></div>
+      <div class="card"><b>Make it yours</b><p>Bigger writing, your own colours, light or dark, and only the tabs you use, in the order you like.</p></div>
       <div class="card"><b>Schedule</b><p>Day, week and list views. Shows your Blueprint OMS calendar too, and copies phone numbers and addresses from the notes into patient files.</p></div>
       <div class="card"><b>Patient files</b><p>Details, visits, hearing tests, notes, payment plans and hearing aids on one page. Search by name, phone, health card or serial number.</p></div>
       <div class="card"><b>Hearing tests</b><p>Click the chart or type the numbers. Prints a clean copy with your clinic's details.</p></div>
-      <div class="card"><b>Hearing consult</b><p>A big-screen, step-by-step talk with the patient: their results in plain words, their options and costs, and a next step they choose.</p></div>
+      <div class="card"><b>Hearing consult</b><p>A big-screen, step-by-step talk with the patient: their results in everyday language, their options and costs, and a next step they choose.</p></div>
       <div class="card"><b>Prices and quotes</b><p>A price list with each hearing aid's specs, a price guide for patients, and quotes that compare models side by side, with or without ADP funding.</p></div>
-      <div class="card"><b>Orders</b><p>Step-by-step orders for every manufacturer: hearing aids, molds, repairs, returns and parts. The patient's details fill in, and the program writes the order sheet and the email for you.</p></div>
+      <div class="card"><b>Orders</b><p>Step-by-step orders for every manufacturer: hearing aids, molds, repairs, returns and parts. The patient's details fill in, and the program writes the order sheet and the email for you. Domes, tips and receivers have a photo.</p></div>
       <div class="card"><b>Search</b><p>One box at the top finds patients, hearing aids and serial numbers, orders, invoices and more. Press Ctrl+F to find words on the screen you're on.</p></div>
       <div class="card"><b>Payment plans</b><p>The payment schedule fills in by itself. Late payments stand out. Only the last 4 digits of a card are kept.</p></div>
       <div class="card"><b>Paperwork</b><p>Drop in invoices, credits, repairs, statements and rebates as PDFs. The program reads them and keeps track of warranties.</p></div>
-      <div class="card"><b>Phone view and reminders</b><p>See today's visits on your phone, and email patients a reminder before their visit. (Windows program)</p></div>
+      <div class="card"><b>Warranty dates</b><p>Every hearing aid by serial number, with the dates its warranty and its loss and damage cover end.</p></div>
+      <div class="card"><b>Email reminders</b><p>Patients get a friendly email before their visit. You set it up once. (Windows program)</p></div>
+      <div class="card"><b>Phone view</b><p>See today's visits and patient files on your phone. It can look, but it can't change anything. (Windows program)</p></div>
     </div>
   </section>
 
   <section>
     <h2>A closer look</h2>
     <div class="pics">
+      <figure><img src="img/help.webp" width="1200" height="800" alt="An orange ring around the button to press, with the steps beside it" loading="lazy"><figcaption>Help shows you which button to press.</figcaption></figure>
+      <figure><img src="img/personalize.webp" width="1200" height="800" alt="The Personalize panel with sets of colours" loading="lazy"><figcaption>Pick your own colours, text size and tabs.</figcaption></figure>
+      <figure><img src="img/schedule.webp" width="1200" height="800" alt="The week calendar with this week's visits and today's list" loading="lazy"><figcaption>The week at a glance.</figcaption></figure>
       <figure><img src="img/patient.webp" width="1200" height="800" alt="A patient's file" loading="lazy"><figcaption>A patient's file.</figcaption></figure>
-      <figure><img src="img/consult-show.webp" width="1200" height="800" alt="The hearing consult, showing where speech sounds sit" loading="lazy"><figcaption>The hearing consult explains results in plain words.</figcaption></figure>
+      <figure><img src="img/orders.webp" width="1200" height="800" alt="Choosing a dome from photos in a new order" loading="lazy"><figcaption>Photos help you pick the right dome or receiver.</figcaption></figure>
+      <figure><img src="img/consult-show.webp" width="1200" height="800" alt="The hearing consult, showing where speech sounds sit" loading="lazy"><figcaption>The hearing consult explains results in everyday language.</figcaption></figure>
       <figure><img src="img/quote.webp" width="1200" height="800" alt="A quote comparing two hearing aids" loading="lazy"><figcaption>A quote comparing two options.</figcaption></figure>
       <figure><img src="img/phone-today.webp" width="520" height="885" alt="Today's visits on a phone" loading="lazy" style="max-width:300px;margin:0 auto"><figcaption>Today's visits on your phone.</figcaption></figure>
     </div>
@@ -164,8 +173,8 @@
   <section id="whats-new">
     <h2>What's new</h2>
     <div class="cards two">
+      <div class="card"><b>Version 1.11.2: Easier to use</b><p>A Home page with big buttons, a Help box that shows you which button to press, and a Personalize button for text size, colours and tabs. Orders now has photos of domes, tips and receivers.</p></div>
       <div class="card"><b>Version 1.10.15: Appointments and colours</b><p>Appointment tools for each visit, every hearing aid's colours with their codes, and receiver and dome lists for every manufacturer in Orders. Plus a Back button, Ctrl + mouse wheel to zoom, and Undo after every delete.</p></div>
-      <div class="card"><b>Version 1.9.5: Search</b><p>One box at the top finds patients, hearing aids and serial numbers, orders, invoices, notes and pages of the program. Press Ctrl+F to light up words on the screen you're on.</p></div>
     </div>
     <p class="small">See every version and what it added in the <a href="https://github.com/PandaBeary/hearing-aid-db#update-history">update history</a>.</p>
   </section>
@@ -189,13 +198,13 @@
     <div class="btns">
       <a class="btn primary" href="https://github.com/PandaBeary/hearing-aid-db/issues/new/choose">Give feedback or suggest an idea</a>
     </div>
-    <p class="small">The feedback forms are on GitHub, which needs a free account. In the program, the same link is under the <b>?</b> Help button.</p>
+    <p class="small">This is on GitHub, which needs a free account. Anyone can read what's posted there, so please leave out patient names. In the program, press <b>Help</b>, then <b>Give feedback</b>.</p>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Hearing Aid Database demo, version 1.10.16. &copy; 2026 PandaBeary. All rights reserved. Free to download and try. Please don't copy, change, share or sell it without asking. See the <a href="https://github.com/PandaBeary/hearing-aid-db/blob/main/LICENSE">license</a>.<br>
-  Not medical advice: the program helps with paperwork and explanations, and doesn't replace your professional judgement. Not made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners. No tracking, no ads, and no outside fonts or scripts on this page.</div>
+  <div class="wrap">Hearing Aid Database demo, version 1.11.2. &copy; 2026 PandaBeary. All rights reserved. Free to download and try. Please don't copy, change, share or sell it without asking. See the <a href="https://github.com/PandaBeary/hearing-aid-db/blob/main/LICENSE">license</a>.<br>
+  Not medical advice: the program helps with paperwork and explanations, and doesn't replace your professional judgement. Not made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names and product photos belong to their owners. No tracking, no ads, and no outside fonts or scripts on this page.</div>
 </footer>
 </body>
 </html>

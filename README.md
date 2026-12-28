@@ -13,7 +13,7 @@ This is a free demo. Try it, then [tell me what you think](https://github.com/Pa
 | **Tutorial** | [How to use it, step by step](https://pandabeary.github.io/hearing-aid-db/tutorial.html) |
 | **Project page** | [pandabeary.github.io/hearing-aid-db](https://pandabeary.github.io/hearing-aid-db/) |
 
-![The week calendar with this week's visits](docs/img/schedule.webp)
+![The Home page, with big buttons for everyday jobs and today's appointments](docs/img/home.webp)
 
 ## What makes it different
 
@@ -38,12 +38,15 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 
 ## What it does
 
+- **Home:** big buttons for everyday jobs, today's appointments, and anything that's waiting for you.
+- **Help that shows you:** type what you want to do in your own words. You get the steps, and it points at each button on the screen.
+- **Make it yours:** bigger writing, your own colours, and only the tabs you use.
 - **Schedule:** day, week and list views. Shows your Blueprint OMS calendar too.
 - **Patient files:** details, visits, hearing tests, notes, payment plans and hearing aids on one page.
 - **Hearing tests:** click the chart or type the numbers, then print a clean copy.
-- **Hearing consult:** a big-screen, step-by-step talk that explains the results in plain words.
+- **Hearing consult:** a big-screen, step-by-step talk that explains the results in everyday language.
 - **Prices and quotes:** a price list with each hearing aid's specs, a price guide for patients, and side-by-side quotes.
-- **Orders:** step-by-step orders for every manufacturer. The patient's details fill in, and the program writes the order sheet and the email for you.
+- **Orders:** step-by-step orders for every manufacturer. The patient's details fill in, and the program writes the order sheet and the email for you. Domes, tips and receivers have a photo, so it's easier to pick the right part.
 - **Payment plans:** the schedule fills in by itself, and late payments stand out.
 - **Search:** one box finds patients, hearing aids, orders, invoices and more. **Ctrl+F** finds words on the screen you're on.
 - **Paperwork:** drop in invoices, credits, repairs, statements and rebates as PDFs.
@@ -72,6 +75,17 @@ We don't know of any other program, free or paid, that reads the hearing aid man
 
 What each version added, newest first.
 
+### 1.11.2 (December 2026)
+
+- **Home page:** the program opens on Home, with big buttons for everyday jobs, today's appointments and anything that's waiting for you.
+- **Help that shows you:** type what you want to do in the Help box, like "move an appointment". You get the steps, and an orange ring shows which button to press. It works without the internet, and what you type stays on your computer.
+- **Make it yours:** press **Personalize** to change the text size and colours, put the tabs in your own order, hide what you don't use, and pick what shows on each page.
+- **Photos in Orders:** domes, tips and receivers now have a photo, so it's easier to pick the right one.
+- **Easier to follow:** a short tip at the top of each page, and a patient's name, phone number and usual jobs at the top of their file.
+- **New tutorial:** more parts, and new pictures for all of them.
+- **Phone view:** a long email address no longer pushes the buttons off the screen.
+- The Windows program gets this update by itself.
+
 ### 1.10.16 (December 2026)
 
 - **Scrolling with bigger text:** on a patient's page, wide tables now only scroll sideways in their own box, so scrolling up and down always moves the page. When the text is made smaller again, the tables go back to normal right away.
@@ -84,7 +98,7 @@ What each version added, newest first.
 - **Hearing aid colours:** each model's colours with their codes, in Details on the price list, on quotes and in the Hearing consult. Orders only show the colours the chosen model comes in, and each patient's hearing aid colour is kept on their page.
 - **Orders:** receiver, dome and wax guard lists for Oticon, Bernafon, ReSound, Signia and Widex, the same as Phonak. Only the choices that fit the chosen model show. Slim tube lengths use each manufacturer's own sizes.
 - **Your own product pictures:** add a picture for a hearing aid in **Update prices**. It shows in Details, on quotes, in the consult and in Orders.
-- **Easier to use:** a Back button, Ctrl + mouse wheel to zoom, your own keyboard shortcuts, Undo after every delete, and error messages in plain words.
+- **Easier to use:** a Back button, Ctrl + mouse wheel to zoom, your own keyboard shortcuts, Undo after every delete, and error messages in everyday language.
 - The More information and guides page is gone. The tutorial is still in the Help menu and on this website.
 - The Windows program gets this update by itself.
 
@@ -130,14 +144,14 @@ No hearing aid manufacturer has approved or partnered with the program yet. Some
 
 ## Feedback
 
-Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). The forms need a free GitHub account. Please don't put real patient details in them.
+Something confusing, broken, or missing? [Give feedback or suggest an idea](https://github.com/PandaBeary/hearing-aid-db/issues/new/choose). You need a free GitHub account for that. Anyone can read what's posted there, so please leave out patient names and details.
 
 ## Terms and Misc Info
 
 - **Free to try, all rights kept.** Please don't copy, change, share or sell it, or put it on another website. Share a link to this page instead. The browser version only runs from this project's official page.
 - **As is.** It's a demo, so it may have mistakes, and it comes with no promises.
 - **Not medical advice.** It helps with paperwork and explanations. It doesn't replace your training or judgement. Check every result before you use it.
-- **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names belong to their owners and only say what the program works with.
+- **Not connected to any company.** It isn't made by, approved by or connected to any hearing aid manufacturer, Blueprint OMS, or HIMSA (Noah). Brand names and product photos belong to their owners and only show what the program works with.
 - **Privacy.** No account, no tracking, no ads. Your records stay on your computer.
 
 ## License
